@@ -1,0 +1,17 @@
+# Eclipse workspace metadata
+.metadata/
+
+# Java compiled files
+*.class
+bin/
+
+# Eclipse temporary files
+*.tmp
+*.bak
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
