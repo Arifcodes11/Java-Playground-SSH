@@ -1,0 +1,13 @@
+package com.spring.practice09;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+public class App {
+	public static void main(String[] args) {
+		ApplicationContext context = new AnnotationConfigApplicationContext(SpringConfig.class);
+		EmployeeMgmt emp = context.getBean(EmployeeMgmt.class);
+
+		emp.displayDetails();
+	}
+}
